@@ -1,0 +1,463 @@
+
+/* ==========================
+   GLOBAL STYLES
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f7f6f0;
+}
+
+
+/* ==========================
+   NAVIGATION BAR
+========================== */
+
+.navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 55px;
+
+    padding: 0 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(25, 83, 84, 0.96);
+
+    z-index: 10;
+}
+
+.logo img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: #ffffff;
+
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+
+    transition: color 0.3s ease;
+}
+
+.navbar nav a:hover {
+    color: #dfbd6f;
+}
+
+
+/* ==========================
+   HERO SECTION
+========================== */
+
+.hero {
+    width: 100%;
+    min-height: 620px;
+    height: 100vh;
+    max-height: 850px;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    overflow: hidden;
+}
+
+
+/* BACKGROUND IMAGE */
+
+.hero-bg {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    z-index: 0;
+}
+
+
+/* DARK TEAL OVERLAY */
+
+.overlay {
+    position: absolute;
+    inset: 0;
+
+    background: rgba(9, 66, 68, 0.82);
+
+    z-index: 1;
+}
+
+
+/* ==========================
+   HERO CONTENT
+========================== */
+
+.hero-content {
+    width: 100%;
+    max-width: 1440px;
+
+    margin: 0 auto;
+    padding: 80px 5% 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+/* ==========================
+   LEFT SIDE CONTENT
+========================== */
+
+.hero-text {
+    width: 53%;
+    max-width: 650px;
+
+    padding-bottom: 30px;
+}
+
+.tagline {
+    color: #dfbd6f;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    letter-spacing: 1.8px;
+
+    margin-bottom: 22px;
+}
+
+.hero-text h1 {
+    font-family: 'Playfair Display', serif;
+
+    font-size: clamp(32px, 3.5vw, 48px);
+    font-weight: 500;
+
+    line-height: 1.12;
+
+    color: #f9f7f0;
+
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #e1e9e7;
+
+    font-size: 13px;
+    line-height: 1.65;
+
+    max-width: 550px;
+
+    margin-bottom: 25px;
+}
+
+
+/* ==========================
+   CTA BUTTONS
+========================== */
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    min-height: 40px;
+
+    padding: 0 17px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    border-radius: 3px;
+
+    transition: all 0.3s ease;
+}
+
+
+/* GOLD BUTTON */
+
+.btn-gold {
+    background: #dfbd6f;
+    color: #193f40;
+
+    border: 1px solid #dfbd6f;
+}
+
+.btn-gold:hover {
+    background: #f0d38d;
+    transform: translateY(-2px);
+}
+
+
+/* DARK BUTTON */
+
+.btn-dark {
+    background: #101313;
+    color: #ffffff;
+
+    border: 1px solid #ffffff;
+}
+
+.btn-dark:hover {
+    background: #ffffff;
+    color: #173e40;
+}
+
+.btn span {
+    font-size: 17px;
+}
+
+
+/* ==========================
+   FOUNDER IMAGE
+========================== */
+
+.founder {
+    width: 43%;
+    height: 490px;
+
+    position: relative;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.founder-image {
+    height: 100%;
+    max-width: 100%;
+
+    object-fit: contain;
+    object-position: bottom;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+/* FOUNDER NAME */
+
+.founder-info {
+    position: absolute;
+
+    top: 23%;
+    right: -2%;
+
+    z-index: 3;
+
+    text-align: left;
+}
+
+.founder-info span {
+    display: block;
+
+    color: #ffffff;
+
+    font-size: 11px;
+    margin-bottom: 2px;
+}
+
+.founder-info h2 {
+    font-family: 'Playfair Display', serif;
+
+    color: #dfbd6f;
+
+    font-size: 29px;
+    font-style: italic;
+    font-weight: 500;
+}
+
+
+/* ==========================
+   OTHER SECTIONS
+========================== */
+
+.placeholder-section {
+    min-height: 300px;
+
+    padding: 80px 8%;
+
+    text-align: center;
+    background: #f7f6f0;
+
+    color: #174c4e;
+}
+
+.placeholder-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.placeholder-section p {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.contact-section {
+    background: #174c4e;
+    color: white;
+}
+
+.contact-section a {
+    color: #dfbd6f;
+    text-decoration: none;
+}
+
+
+/* ==========================
+   TABLET RESPONSIVENESS
+========================== */
+
+@media (max-width: 900px) {
+
+    .hero-content {
+        padding-left: 4%;
+        padding-right: 4%;
+    }
+
+    .hero-text {
+        width: 55%;
+    }
+
+    .hero-text h1 {
+        font-size: 34px;
+    }
+
+    .founder {
+        width: 43%;
+        height: 400px;
+    }
+
+    .founder-info h2 {
+        font-size: 23px;
+    }
+
+}
+
+
+/* ==========================
+   MOBILE RESPONSIVENESS
+========================== */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        height: 65px;
+        padding: 0 18px;
+    }
+
+    .logo img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .navbar nav {
+        gap: 13px;
+    }
+
+    .navbar nav a {
+        font-size: 10px;
+    }
+
+    .hero {
+        min-height: 850px;
+        height: auto;
+
+        background-position: center;
+    }
+
+    .hero-content {
+        padding: 115px 22px 0;
+
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-text {
+        width: 100%;
+        padding-bottom: 0;
+    }
+
+    .tagline {
+        font-size: 10px;
+    }
+
+    .hero-text h1 {
+        font-size: 34px;
+    }
+
+    .description {
+        font-size: 13px;
+    }
+
+    .hero-buttons {
+        gap: 10px;
+    }
+
+    .btn {
+        font-size: 10px;
+        padding: 0 12px;
+    }
+
+    .founder {
+        width: 100%;
+        height: 370px;
+        margin-top: 20px;
+    }
+
+    .founder-image {
+        max-width: 90%;
+    }
+
+    .founder-info {
+        top: 20%;
+        right: 0;
+    }
+
+    .founder-info h2 {
+        font-size: 23px;
+    }
+
+}
